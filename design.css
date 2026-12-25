@@ -1,0 +1,163 @@
+
+/* تنظیمات کلی صفحه */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background-color: #fff8f5;
+    color: #604b48;
+    line-height: 1.8;
+}
+
+/* سربرگ */
+header {
+    background-color: #f8dce3;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #a65d75;
+    margin: 0;
+}
+
+/* منوی سایت */
+nav a {
+    text-decoration: none;
+    color: #79515d;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d66c91;
+}
+
+/* بخش خوش آمدگویی */
+.hero {
+    background-color: #ffe9ee;
+    text-align: center;
+    padding: 90px 20px;
+    border-radius: 0 0 50px 50px;
+}
+
+.hero h2 {
+    color: #a65370;
+    font-size: 32px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* دکمه */
+.button {
+    display: inline-block;
+    background-color: #d98ca5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background-color: #b96c87;
+}
+
+/* بخش ها */
+section {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+section h2 {
+    color: #a65370;
+}
+
+/* کارت های گربه */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px #e8cbd2;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card h3 {
+    color: #bd718b;
+}
+
+/* پایین سایت */
+footer {
+    background-color: #f8dce3;
+    color: #89566a;
+    text-align: center;
+    padding: 20px;
+}
+
+/* نمایش در موبایل */
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+}
+
+/* گالری عکس ها */
+
+.gallery-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.gallery-images img {
+    width: 220px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #ddd;
+}
